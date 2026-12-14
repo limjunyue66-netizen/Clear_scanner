@@ -6,13 +6,9 @@ Turn any webcam, mobile camera, image, or PDF into crisp, whitened, multi-page s
 
 ---
 
-## Screenshots
+## Preview
 
-### Desktop Workspace
-![Clear Scanner Desktop](docs/screenshots/desktop-home.png)
-
-### Mobile Responsive View
-![Clear Scanner Mobile](docs/screenshots/mobile-home.png)
+![Clear Scanner Workspace](docs/screenshots/desktop-home.png)
 
 ---
 
