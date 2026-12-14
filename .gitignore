@@ -1,0 +1,23 @@
+# Local runtime storage & user scanned documents (privacy protection)
+storage/data.json
+storage/pages/*
+!storage/pages/.gitkeep
+
+# Environment & credentials
+.env
+.env.*
+*.key
+*.pem
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor folders
+.vscode/
+.idea/
